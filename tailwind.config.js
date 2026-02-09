@@ -1,17 +1,24 @@
 /** @type {import('tailwindcss').Config} */
-// eslint-disable-next-line
 export default {
-  content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
+  content: [
+    "./app/**/*.{ts,tsx}",
+    "./components/**/*.{ts,tsx}",
+    "./lib/**/*.{ts,tsx}",
+  ],
   theme: {
-    fontFamily: {
-      sans: "Roboto Mono, monospace",
-    },
     extend: {
       colors: {
-        spacePizza: "#1a1a1a",
+        ink: "#1f1a17",
+        paper: "#f6efe7",
+        sand: "#efe4d4",
+        accent: "#1d5b72",
+        coral: "#e76f51",
       },
-      height: {
-        screen: "100dvh",
+      boxShadow: {
+        soft: "0 20px 60px -35px rgba(31, 26, 23, 0.5)",
+      },
+      borderRadius: {
+        xl: "1.1rem",
       },
     },
   },

@@ -1,8 +1,35 @@
-# React + Vite
+# Мини-приложение: каталог недвижимости
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Небольшое приложение на Next.js (App Router) со списком объектов недвижимости и переключателем валюты. Базовая цена хранится в THB, выбранная пользователем валюта сохраняется между сессиями через cookie и корректно отображается при SSR без визуального мерцания.
 
-Currently, two official plugins are available:
+## Стек
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Next.js 16 (App Router)
+- React + TypeScript (strict mode)
+- Tailwind CSS
+- Shadcn UI (Dropdown Menu)
+
+## Запуск проекта
+
+1. Установить зависимости:
+
+```bash
+npm install
+```
+
+2. Запустить dev-сервер:
+
+```bash
+npm run dev
+```
+
+Приложение будет доступно по адресу `http://localhost:3000`.
+
+## Примечания
+
+- Статичные курсы валют:
+  - THB — 1
+  - USD — 0.0286
+  - EUR — 0.0263
+  - RUB — 2.57
+- Все UI-тексты — на русском языке.
